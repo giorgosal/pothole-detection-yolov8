@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Credentials & API keys
+kaggle.json
+.env
+*.key
+*credentials*
+secrets.json
+
+# Data files
+data/annotated_potholes/
+data/Pothole-Detection-1/
+*.csv
+*.json
+*.pkl
+*.pickle
+*.parquet
+*.h5
+*.hdf5
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.onnx
+*.weights
+*.pb
+runs/
+
+# Outputs (generated during training)
+outputs/runs/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Images (raw dataset images — but allow assets folder)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+!assets/*.png
+!assets/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Colab residuals
+sample_data/
